@@ -1,4 +1,8 @@
 # Loan Approval Prediction
-This is predicting Loan Approval and Credit-worthiness among loan applicants from a financial institution
+This is predicting Loan Approval and Credit-worthiness among loan applicants from a financial institution.
+
+The project analyzed 5,000 loan transactions through data cleaning in Power Query, dashboard development in Power BI, and machine learning model building in Python to understand approval patterns, credit risk, and fraud. Data was standardized, checked for duplicates, missing values, and outliers, and enriched with features such as Age Group, Loan-to-Credit Ratio, Credit Utilization, and Spending Rate. In Power BI, DAX measures were created for approved loans (1,710), rejected loans (1,630), and fraudulent transactions (300), with average credit utilization at 63.24% and risk categorized as low, moderate, high, and critical. Key insights showed fraud peaked in April for most age groups, Seattle, San Jose, and Washington were fraud hotspots, female clients had higher approval rates, and 60-month loans were approved more often than 12-month loans. Customers over 50 were mostly low-risk, while those aged 30-50 were mostly critical-risk, and females dominated both low and critical risk categories. 
+
+For modeling, Loan Status (Approved, Rejected, Closed) was encoded, features were standardized and split 80:20, and multiple classifiers including Decision Tree, SVC, KNN, CatBoost, and ensemble methods were tested. The Boosting model performed best with 35% accuracy compared to a 32% average, with Reward Points, Loan Amount, Age, and Account Balance identified as the most important predictors. The final model was deployed as a Loan Approval Prediction Application on Streamlit using the top 10 features.
 
 Solution as deployed on [Streamlit](https://loanapprovalprediction-mxmslnxrrdft86snxp9usw.streamlit.app/)
